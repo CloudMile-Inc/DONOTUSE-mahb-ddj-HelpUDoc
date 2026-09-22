@@ -22,7 +22,7 @@
     "@helpudoc/contracts": "file:../packages/contracts",
     "@helpudoc/dashboard-runtime": "file:../packages/dashboard-runtime",
     "@hocuspocus/provider": "^3.4.3",
-    "@mdxeditor/editor": "^3.48.0",
+    "@mdxeditor/editor": "^4.2.5",
     "@monaco-editor/react": "^4.7.0",
     "@mui/icons-material": "^7.3.4",
     "@mui/material": "^7.3.4",
