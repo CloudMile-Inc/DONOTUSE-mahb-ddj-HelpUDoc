@@ -15,8 +15,8 @@
   "dependencies": {
     "@a2ui/react": "0.10.0",
     "@a2ui/web_core": "0.10.0",
-    "@copilotkit/react-core": "^1.51.3",
-    "@copilotkit/react-ui": "^1.51.3",
+    "@copilotkit/react-core": "^1.70.1",
+    "@copilotkit/react-ui": "^1.70.1",
     "@emotion/react": "^11.14.0",
     "@emotion/styled": "^11.14.1",
     "@helpudoc/contracts": "file:../packages/contracts",
